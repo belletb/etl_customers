@@ -1,0 +1,6 @@
+.venv/
+
+output/
+
+.vscode/
+.idea/
